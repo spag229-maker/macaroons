@@ -1,0 +1,473 @@
+@media screen and (max-width: 1620px) {
+
+
+    .information_advantages,
+    .products_items {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        row-gap: 125px;
+        justify-content: space-between;
+        justify-items: center;
+    }
+}
+
+
+@media screen and (max-width: 1231px) {
+
+    .item-img {
+        left: 0;
+    }
+
+    .slider-container {
+        max-width: 768px;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 1183px) {
+
+    .header .container {
+        padding: 38px 18px 0 18px;
+        justify-content: space-between;
+    }
+
+    .order-form_input-data {
+        width: 300px;
+    }
+
+    .footer .container {
+        justify-content: space-around;
+    }
+
+    .information .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .information_text {
+        margin: 0 auto;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .information_text-description {
+        margin: 0 auto;
+    }
+
+    .information_image {
+        position: static;
+        margin: 42px auto;
+    }
+
+}
+
+
+@media screen and (max-width: 991px) {
+    .item-img {
+        left: 60px;
+    }
+}
+
+@media screen and (max-width: 760px) {
+    .slider-container {
+        max-width: 320px;
+    }
+}
+
+@media screen and (max-width: 789px){
+
+    .slider-item .slick-slide .slick-current .slick-active {
+        width: 255px;
+    }
+
+    .slider-container {
+        width: 320px;
+    }
+
+    .item-img {
+        left: 0;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .content .container {
+        flex-wrap: wrap;
+    }
+
+    .content_text-action,
+    .content_text {
+        margin-right: unset;
+    }
+
+    .content_images-image {
+        margin-left: 169px;
+    }
+
+    .header .header_phone a {
+        visibility: hidden;
+    }
+
+    .advantage {
+        justify-items: center;
+        text-align: center;
+    }
+
+    .order-form .container {
+        position: relative;
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .order-form_input-data {
+        max-width: 406px;
+    }
+
+    .order-form_input-data h3 {
+        margin: 50px 0 20px 0;
+    }
+
+    .order-form_image {
+        position: absolute;
+        bottom: 0;
+        right: 18px;
+    }
+
+    .animated-image2 {
+        left: 594px;
+        top: 100px;
+    }
+
+    .gift {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 711px) {
+
+
+    .products .container {
+        justify-content: center;
+    }
+
+    .products .container h1 {
+        font-size: 45px;
+    }
+
+    .products_items {
+        /*grid-template-columns: 1fr;*/
+        /*grid-template-rows: 1fr 1fr 1fr 1fr;*/
+    }
+
+}
+
+@media screen and (max-width: 660px) {
+
+    .header {
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 9;
+    }
+
+    .header .container {
+        padding-bottom: 38px;
+    }
+
+    .navigation {
+        display: none;
+    }
+
+    .navigation.open {
+        display: block;
+    }
+
+    #close-button.open {
+        display: block;
+    }
+
+    .navigation ul {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        background-color: #ffffff85;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        z-index: 5;
+    }
+
+    .navigation ul li {
+        margin: 45px;
+    }
+
+    .header_phone a {
+        display: none;
+    }
+
+    .header_phone::after,
+    .header_phone::before {
+        content: '';
+        display: block;
+        width: 40px;
+        height: 8px;
+
+    }
+
+    .header_phone::after {
+        height: 8px;
+        border-bottom: 2px solid #821328;
+        border-top: 2px solid #821328;
+    }
+
+    .header_phone::before {
+        border-top: 2px solid #821328;
+    }
+
+    .content_text h1 {
+        max-width: 546px;
+    }
+
+    .order-form .container {
+        justify-content: center;
+    }
+
+    .order-form_input-data {
+        display: flex;
+        flex-direction: column;
+        max-width: unset;
+        width: 100%;
+    }
+
+    .order-form_input-data_input {
+        width: -webkit-fill-available;
+        max-width: unset;
+    }
+
+    .order-form_input-data_input-phone {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #phone {
+        width: unset;
+    }
+
+    .order-form_input-data button {
+        width: -webkit-fill-available;
+    }
+
+    .animated-image2 {
+        display: none;
+    }
+
+    #bottom-image {
+        display: none;
+    }
+
+    .animated-image {
+        top: 195px;
+        left: 260px;
+        z-index: -1;
+    }
+}
+
+@media screen and (max-width: 551px) {
+
+    .content_images-image {
+        margin-left: 0;
+    }
+
+    .content .container {
+        padding-bottom: 0;
+        justify-content: center;
+    }
+
+    .content_text h1 {
+        line-height: 40px;
+        max-width: 336px;
+        font-size: 26px;
+        margin: 0 auto;
+    }
+
+    .content_text-action {
+        text-align: center;
+    }
+
+    .content_text-container {
+        margin: 40px 0;
+    }
+
+    .content_text-container span {
+    }
+
+    .content_images-image {
+        display: flex;
+        transform: scale(0.8);
+        padding: 0;
+        justify-content: center;
+    }
+
+    .information_text {
+        max-width: 360px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .information_text h1 {
+        line-height: 35px;
+        max-width: 295px;
+        font-size: 30px;
+    }
+
+    .information_text-description {
+        max-width: 341px;
+        font-size: 16px;
+        margin: 0;
+    }
+
+    .information_image img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .information_advantages {
+        margin: 30px 0 0 0;
+        row-gap: 35px;
+    }
+
+    .information_advantage-text {
+        max-width: 170px;
+    }
+
+    .information_advantage-text h2 {
+        margin: 0 auto;
+        font-size: 17px;
+    }
+
+    .information_advantage-text span {
+        font-size: 13px;
+    }
+
+
+    .products .container h1 {
+        font-size: 30px;
+    }
+
+    .footer .container {
+        position: relative;
+        padding: 50px 0 50px 0;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-logo {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 95px;
+    }
+
+    .footer-logo span {
+        display: none;
+
+    }
+
+    #footer-rules {
+        display: block;
+        font-family: Gilroy, sans-serif;
+        color: #e3acb4;
+        font-size: 12px;
+        padding-top: 40px;
+    }
+
+    .contacts {
+        position: absolute;
+        top: 100px;
+    }
+
+}
+
+
+@media screen and (max-width: 435px) {
+    .animated-image {
+        top: 240px;
+    }
+
+    .order-form_input-data h1 {
+        font-size: 35px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+
+    .content .container {
+        justify-content: center;
+    }
+
+    .header .container {
+        /*padding: 38px 18px 0 18px;*/
+    }
+
+    .animated-image {
+        top: 175px
+    }
+
+    .animated-image2 {
+        display: none;
+    }
+
+    .order-form .container {
+        padding-bottom: 77px;
+    }
+
+    .order-form_input-data h1 {
+        max-width: 271px;
+        font-size: 30px;
+    }
+
+    .order-form_input-data h2 {
+        max-width: 342px;
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 373px) {
+
+    .content_text h1,
+    .content_text-container,
+    .content_text-container span,
+    .information_text,
+    .information_text-description {
+        max-width: 290px;
+    }
+
+    .information_advantage-text {
+        max-width: 140px;
+    }
+}
+
+@media screen and (max-width: 357px) {
+
+    .information_text h1 {
+        max-width: 290px;
+    }
+
+    .information_text-description {
+        max-width: 290px;
+    }
+
+    .animated-image {
+        left: 190px;
+    }
+
+    .products .container h1 {
+        font-size: 25px;
+    }
+}
